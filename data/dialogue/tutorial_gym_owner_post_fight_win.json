@@ -1,0 +1,26 @@
+{
+	"id": "tutorial_gym_owner_post_fight_win",
+	"nodes": {
+		"start": {
+			"speaker": "Coach Reyes",
+			"text": "Good. You can fight. I'll give you that.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Coach Reyes",
+			"text": "But talent without a facility behind it is a dead end. Membership here is five hundred a month.",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Player",
+			"text": "I don't have that kind of money.",
+			"next": "d"
+		},
+		"d": {
+			"speaker": "Coach Reyes",
+			"text": "Then we're done here. Come back when you do.",
+			"event": "finish",
+			"next": null
+		}
+	}
+}

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="BattleData" format=3 uid="uid://dpr12sc65t4ip"]
+
+[ext_resource type="Resource" uid="uid://b4gq55238r8y8" path="res://data/fighters/fighter_opponent.tres" id="1_2oio2"]
+[ext_resource type="Script" uid="uid://ch64e0664cxlg" path="res://scripts/resources/battle_data.gd" id="1_mw0cv"]
+
+[resource]
+script = ExtResource("1_mw0cv")
+opponent = ExtResource("1_2oio2")
+pre_fight_dialogue = "res://data/dialogue/tutorial_intro.json"
+background_image = "res://assets/backgrounds/bg_bar_interior.png"
+metadata/_custom_type_script = "uid://ch64e0664cxlg"

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://do47mlclt1ae2"]
+
+[ext_resource type="Script" uid="uid://bcbxuyh0hn8c4" path="res://scripts/scenes/season_end_screen.gd" id="1_nxojm"]
+
+[node name="Node" type="Node" unique_id=590500161]
+script = ExtResource("1_nxojm")

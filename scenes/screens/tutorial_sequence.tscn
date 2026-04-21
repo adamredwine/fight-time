@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d2ti68f7jh8xq"]
+
+[ext_resource type="Script" uid="uid://c4jyro4iuwhh8" path="res://scripts/scenes/tutorial_sequence.gd" id="1_edukv"]
+
+[node name="tutorial_sequence" type="Node" unique_id=1297285978]
+script = ExtResource("1_edukv")

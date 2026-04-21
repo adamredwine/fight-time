@@ -1,0 +1,21 @@
+{
+	"id": "tutorial_ready_to_fight",
+	"nodes": {
+		"start": {
+			"speaker": "Coach Reyes",
+			"text": "You've had enough time to find your feet. Now let's see if there's anything real behind those hands.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Player",
+			"text": "You sure about this?",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Coach Reyes",
+			"text": "Glove up.",
+			"event": "start_fight",
+			"next": null
+		}
+	}
+}

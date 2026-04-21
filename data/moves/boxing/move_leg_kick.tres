@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bmmuy4cosp2yl"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_v14qe"]
+
+[resource]
+script = ExtResource("1_v14qe")
+move_name = "Leg Kick"
+region = 2
+stamina_cost = 18.0
+base_damage = 18.0
+description = "A low strike targeting the thigh. Less powerful than a punch but harder to see and physically takes you out of the line of fire."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://3d2q58kb135t"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_u2h15"]
+
+[resource]
+script = ExtResource("1_u2h15")
+move_name = "Body Blow"
+region = 1
+stamina_cost = 20.0
+base_damage = 22.0
+description = "A punch driven into the midsection. Wears down an opponent's stamina over time and forces them to split their guard."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

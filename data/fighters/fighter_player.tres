@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FighterData" format=3 uid="uid://1l4aawfyyx6m"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_j2ifa"]
+[ext_resource type="Script" uid="uid://cipkmk873kt00" path="res://scripts/resources/fighter_data.gd" id="2_y71q4"]
+
+[resource]
+script = ExtResource("2_y71q4")
+fighter_name = "Player"
+perception = 0.8
+moves_folder = "res://data/moves/boxing/"
+metadata/_custom_type_script = "uid://cipkmk873kt00"

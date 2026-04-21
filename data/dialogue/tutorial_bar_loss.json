@@ -1,0 +1,20 @@
+{
+	"id": "tutorial_bar_loss",
+	"nodes": {
+		"start": {
+			"speaker": "Stranger",
+			"text": "You got your face rearranged but you didn't go down. That says something.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Player",
+			"text": "Didn't feel like it said anything good.",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Stranger",
+			"text": "Stubbornness is half of this game. My gym is two blocks east. Come by tomorrow.",
+			"next": null
+		}
+	}
+}

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b4f23hmavu3xl"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_ted1w"]
+
+[resource]
+script = ExtResource("1_ted1w")
+move_name = "Sloppy Low Kick"
+region = 2
+stamina_cost = 22.0
+base_damage = 26.0
+block_efficiency = 0.0
+description = "A wild, uncontrolled kick."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

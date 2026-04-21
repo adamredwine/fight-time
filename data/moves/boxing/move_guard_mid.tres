@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bt1pr1j1mm3ij"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_emg1u"]
+
+[resource]
+script = ExtResource("1_emg1u")
+move_name = "Guard Mid"
+region = 1
+stamina_cost = 4.0
+base_damage = 0.0
+description = "A solid body guard. Elbows tight to the ribs, protecting the midsection cleanly."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

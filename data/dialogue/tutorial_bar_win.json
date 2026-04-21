@@ -1,0 +1,20 @@
+{
+	"id": "tutorial_bar_win",
+	"nodes": {
+		"start": {
+			"speaker": "Stranger",
+			"text": "Not bad. I've seen a lot of scraps in this bar. Most end faster and uglier than that.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Player",
+			"text": "Yeah. Thanks.",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Stranger",
+			"text": "You've got something. Raw, but something. My gym is two blocks east. Come by tomorrow.",
+			"next": null
+		}
+	}
+}

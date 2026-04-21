@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bohrbe15wrs7j"]
+
+[ext_resource type="Script" uid="uid://b7shmensmqy3j" path="res://scenes/cutscenes/cutscene_bar_resolution_win.gd" id="1_6egj4"]
+
+[node name="BarResolutionWin" type="Node" unique_id=133608689]
+script = ExtResource("1_6egj4")

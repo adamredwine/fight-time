@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dlvdryf5lb4ns"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_t3f4d"]
+
+[resource]
+script = ExtResource("1_t3f4d")
+move_name = "Hook"
+stamina_cost = 30.0
+base_damage = 35.0
+description = "A powerful arcing punch targeting the side of the head. Devastating when it lands but costly to throw and easy to see coming."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

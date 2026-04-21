@@ -1,0 +1,35 @@
+{
+	"id": "tutorial_gym_tour",
+	"nodes": {
+		"start": {
+			"speaker": "Coach Reyes",
+			"text": "This is the place. Not pretty, but it works.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Coach Reyes",
+			"text": "That board on the wall is the fight calendar. Every bout I book goes up there. You pick your fights from it.",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Coach Reyes",
+			"text": "The map shows you the venues. Some are close, some aren't. Location matters — tired fighters lose fights.",
+			"next": "d"
+		},
+		"d": {
+			"speaker": "Coach Reyes",
+			"text": "Bags, weights, mitts — all yours. Train here and you improve. Don't train and you stagnate. Simple.",
+			"next": "e"
+		},
+		"e": {
+			"speaker": "Player",
+			"text": "What do you want in return?",
+			"next": "f"
+		},
+		"f": {
+			"speaker": "Coach Reyes",
+			"text": "We'll get to that. For now, glove up. Marco will warm you up.",
+			"next": null
+		}
+	}
+}

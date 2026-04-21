@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FighterData" format=3 uid="uid://b4gq55238r8y8"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_23px5"]
+[ext_resource type="Script" uid="uid://cipkmk873kt00" path="res://scripts/resources/fighter_data.gd" id="2_cxqbt"]
+[ext_resource type="Resource" uid="uid://cd0hbhoc2thys" path="res://data/moves/boxing/move_sloppy_block_mid.tres" id="2_ilauj"]
+[ext_resource type="Resource" uid="uid://bywod5jtohcwh" path="res://data/moves/boxing/move_sloppy_block_high.tres" id="3_1ko7d"]
+[ext_resource type="Resource" uid="uid://bsy0mqhurqxjp" path="res://data/moves/boxing/move_sloppy_punch.tres" id="4_45a27"]
+[ext_resource type="Resource" uid="uid://doqd773sr43vi" path="res://data/moves/boxing/move_sloppy_block_low.tres" id="5_tfskv"]
+[ext_resource type="Resource" uid="uid://3d2q58kb135t" path="res://data/moves/boxing/move_body_blow.tres" id="6_su2h6"]
+[ext_resource type="Resource" uid="uid://bmmuy4cosp2yl" path="res://data/moves/boxing/move_leg_kick.tres" id="7_26k4u"]
+[ext_resource type="Resource" uid="uid://dlvdryf5lb4ns" path="res://data/moves/boxing/move_hook.tres" id="8_qw06t"]
+[ext_resource type="Resource" uid="uid://lxtlak0dy1p0" path="res://data/moves/boxing/move_jab.tres" id="9_edjef"]
+
+[resource]
+script = ExtResource("2_cxqbt")
+fighter_name = "Opponent"
+aggression = 0.7
+base_move_weights = Array[float]([0.5, 0.5, 1.5, 0.5, 1.5, 1.0, 2.5, 2.0, 0.0])
+available_moves = Array[ExtResource("1_23px5")]([ExtResource("2_ilauj"), ExtResource("3_1ko7d"), ExtResource("4_45a27"), ExtResource("5_tfskv"), ExtResource("6_su2h6"), ExtResource("7_26k4u"), ExtResource("8_qw06t"), ExtResource("9_edjef"), null])
+moves_folder = "res://data/moves/boxing/"
+metadata/_custom_type_script = "uid://cipkmk873kt00"

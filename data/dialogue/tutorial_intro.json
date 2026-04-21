@@ -1,0 +1,29 @@
+{
+	"id": "test_intro",
+	"nodes": {
+		"start": {
+			"speaker": "Stranger",
+			"text": "You got a problem, pal?",
+			"next": "player_response"
+		},
+		"player_response": {
+			"speaker": "Player",
+			"text": "Just minding my own business.",
+			"choices": [
+				{ "text": "Walk away.", "next": "deescalate" },
+				{ "text": "Make me.", "next": "escalate" }
+			]
+		},
+		"deescalate": {
+			"speaker": "Stranger",
+			"text": "Smart move, punk.",
+			"next": null
+		},
+		"escalate": {
+			"speaker": "Stranger",
+			"text": "Wrong answer.",
+			"event": "start_fight",
+			"next": null
+		}
+	}
+}

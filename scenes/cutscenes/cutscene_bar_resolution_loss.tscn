@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bvf0ffyq22se2"]
+
+[ext_resource type="Script" uid="uid://k4752v2dqj50" path="res://scenes/cutscenes/cutscene_bar_resolution_loss.gd" id="1_qqast"]
+
+[node name="BarResolutionLoss" type="Node" unique_id=1075546398]
+script = ExtResource("1_qqast")

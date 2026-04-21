@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://lxtlak0dy1p0"]
+
+[ext_resource type="Script" uid="uid://sd50qwor8mn" path="res://scripts/resources/move_data.gd" id="1_wuqmb"]
+
+[resource]
+script = ExtResource("1_wuqmb")
+move_name = "Jab"
+stamina_cost = 12.0
+base_damage = 12.0
+description = "A quick, straight lead hand punch. Low power but fast and energy efficient — the foundation of any boxer's offense."
+metadata/_custom_type_script = "uid://sd50qwor8mn"

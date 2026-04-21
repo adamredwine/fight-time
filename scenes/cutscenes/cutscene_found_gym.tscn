@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cu0qy4sneuto1"]
+
+[ext_resource type="Script" uid="uid://bad0ld8wg57o0" path="res://scenes/cutscenes/cutscene_found_gym.gd" id="1_yi2jb"]
+
+[node name="FoundGym" type="Node" unique_id=1702806498]
+script = ExtResource("1_yi2jb")

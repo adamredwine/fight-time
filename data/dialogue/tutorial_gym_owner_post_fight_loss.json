@@ -1,0 +1,26 @@
+{
+	"id": "tutorial_gym_owner_post_fight_loss",
+	"nodes": {
+		"start": {
+			"speaker": "Coach Reyes",
+			"text": "You've got heart. Enough skill to make it interesting. But this gym doesn't run on potential.",
+			"next": "b"
+		},
+		"b": {
+			"speaker": "Coach Reyes",
+			"text": "Membership is five hundred a month. Have it or don't bother coming back.",
+			"next": "c"
+		},
+		"c": {
+			"speaker": "Player",
+			"text": "I don't have it.",
+			"next": "d"
+		},
+		"d": {
+			"speaker": "Coach Reyes",
+			"text": "Then get it. This conversation is over.",
+			"event": "finish",
+			"next": null
+		}
+	}
+}
